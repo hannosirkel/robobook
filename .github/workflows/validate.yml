@@ -106,5 +106,5 @@ jobs:
         # agents edit workflows constantly. See standards/security.md.
         run: |
           set -euo pipefail
-          python -m pip install 'zizmor==1.29.0'
+          python -m pip install 'zizmor==1.33.1'
           zizmor --persona=regular .github/workflows/

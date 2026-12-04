@@ -3,9 +3,9 @@
 #
 # Two settings, each for a reason. Everything else is ruff's default.
 
-# The Validate workflow installs Python 3.13. Left unset, ruff assumes 3.10 and
+# The Validate workflow installs Python 3.15. Left unset, ruff assumes 3.10 and
 # offers modernisation advice for a version this repository never runs.
-target-version = "py313"
+target-version = "py315"
 
 [lint]
 # Every test module puts `sys.path` manipulation above its imports of the

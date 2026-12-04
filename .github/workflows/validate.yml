@@ -22,10 +22,10 @@ jobs:
           persist-credentials: false
 
       - name: Set up Python
-        # actions/setup-python v7.0.0
-        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        # actions/setup-python v7.1.0
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
-          python-version: '3.13'
+          python-version: '3.15.2'
 
       - name: Install dependencies
         run: |
@@ -73,8 +73,8 @@ jobs:
           persist-credentials: false
 
       - name: Check layout
-        # DavidAnson/markdownlint-cli2-action v24.2.0
-        uses: DavidAnson/markdownlint-cli2-action@21c1be1b93ad9ed58fa840aacc3f279cde2a72ff
+        # DavidAnson/markdownlint-cli2-action v25.1.0
+        uses: DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7
         with:
           globs: '**/*.md'
 
@@ -96,10 +96,10 @@ jobs:
           persist-credentials: false
 
       - name: Set up Python
-        # actions/setup-python v7.0.0
-        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        # actions/setup-python v7.1.0
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
-          python-version: '3.13'
+          python-version: '3.15.2'
 
       - name: Lint the workflows
         # A workflow is the shortest path from a pull request to a token, and
